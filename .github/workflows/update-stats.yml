@@ -1,0 +1,44 @@
+name: Update GitHub Stats SVGs
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Obsidian Copper stats and language SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/update_stats.py
+
+      - name: Validate SVG compliance and README links
+        run: python scripts/validate_repo.py
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          if git diff --quiet -- assets/stats-card.svg assets/top-languages.svg; then
+            echo "No changes to SVG stats."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/top-languages.svg
+          git commit -m "chore: refresh GitHub stats and language SVGs"
+          git push

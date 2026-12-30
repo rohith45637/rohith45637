@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="100%" role="img" aria-labelledby="icon-interview">
+  <title id="icon-interview">AI-Powered 1-to-1 Interview System Icon</title>
+  <rect x="0" y="0" width="96" height="96" fill="#151515"/>
+  <!-- Layered 3D box -->
+  <rect x="14" y="14" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="8" y="8" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <!-- Microphone capsule -->
+  <rect x="37" y="21" width="14" height="26" rx="7" fill="#C58B62"/>
+  <path d="M30 40 C30 50 36 56 44 56 C52 56 58 50 58 40" fill="none" stroke="#E5E7EB" stroke-width="2.75" stroke-linecap="round"/>
+  <line x1="44" y1="56" x2="44" y2="66" stroke="#E5E7EB" stroke-width="2.75" stroke-linecap="round"/>
+  <line x1="34" y1="66" x2="54" y2="66" stroke="#C58B62" stroke-width="2.75" stroke-linecap="round"/>
+  <!-- Voice waveform ticks -->
+  <line x1="21" y1="36" x2="21" y2="48" stroke="#C58B62" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="67" y1="36" x2="67" y2="48" stroke="#C58B62" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

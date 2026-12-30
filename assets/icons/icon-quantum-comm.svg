@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="100%" role="img" aria-labelledby="icon-quantum">
+  <title id="icon-quantum">Post-Quantum Secure Communication Icon</title>
+  <rect x="0" y="0" width="96" height="96" fill="#151515"/>
+  <rect x="14" y="14" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="8" y="8" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <!-- Hexagon lattice + key nodes -->
+  <polygon points="44,21 63,32 63,56 44,67 25,56 25,32" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <polygon points="44,31 54,37 54,51 44,57 34,51 34,37" fill="#151515" stroke="#E5E7EB" stroke-width="1.75"/>
+  <circle cx="44" cy="44" r="4" fill="#C58B62"/>
+  <circle cx="44" cy="21" r="3" fill="#E5E7EB"/>
+  <circle cx="63" cy="56" r="3" fill="#E5E7EB"/>
+  <circle cx="25" cy="56" r="3" fill="#E5E7EB"/>
+</svg>

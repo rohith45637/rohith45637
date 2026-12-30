@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-labelledby="repo-banner-title">
+  <title id="repo-banner-title">[PROJECT_TITLE] — Repository Banner Template</title>
+  <rect x="0" y="0" width="1200" height="260" fill="#151515"/>
+
+  <!-- Layered 3D back frame -->
+  <rect x="26" y="26" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <!-- Front frame -->
+  <rect x="18" y="18" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+
+  <!-- Top Copper rail -->
+  <rect x="44" y="18" width="180" height="5" fill="#C58B62"/>
+
+  <!-- Left Icon Box (Layered 3D) -->
+  <rect x="54" y="64" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="48" y="58" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <!-- Terminal / Module vector mark -->
+  <rect x="74" y="84" width="68" height="68" rx="8" fill="#151515" stroke="#E5E7EB" stroke-width="2"/>
+  <polyline points="88,108 102,118 88,128" fill="none" stroke="#C58B62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="108" y1="128" x2="128" y2="128" stroke="#E5E7EB" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Repository category + status -->
+  <rect x="202" y="52" width="176" height="26" rx="5" fill="#C58B62"/>
+  <text x="290" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">[STATUS_LABEL]</text>
+
+  <text x="394" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">ROHITH45637 // [CATEGORY_TAG]</text>
+
+  <!-- Project Title -->
+  <text x="202" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#E5E7EB">[PROJECT_TITLE]</text>
+
+  <!-- Project Tagline -->
+  <text x="202" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#E5E7EB">[PROJECT_TAGLINE — concise verified description of repository purpose]</text>
+
+  <!-- Tech Stack Pills -->
+  <rect x="202" y="170" width="128" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="266" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">[STACK_1]</text>
+
+  <rect x="342" y="170" width="128" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="406" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">[STACK_2]</text>
+
+  <rect x="482" y="170" width="128" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="546" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">[STACK_3]</text>
+
+  <rect x="622" y="170" width="128" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="686" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">[STACK_4]</text>
+
+  <!-- Right architectural accent nodes -->
+  <line x1="1030" y1="60" x2="1136" y2="60" stroke="#C58B62" stroke-width="1.5"/>
+  <circle cx="1136" cy="60" r="4" fill="#C58B62"/>
+  <line x1="1062" y1="76" x2="1136" y2="76" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="1062" cy="76" r="3" fill="#E5E7EB"/>
+</svg>

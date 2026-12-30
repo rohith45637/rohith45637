@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-labelledby="skills-set-title">
+  <title id="skills-set-title">Technical Skills — Verified Obsidian Copper Bento Matrix</title>
+  <rect x="0" y="0" width="1200" height="280" fill="#151515"/>
+
+  <!-- Group 1: Languages & Web -->
+  <rect x="20" y="20" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="12" y="12" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="12" y="30" width="5" height="208" fill="#C58B62"/>
+  <text x="34" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#C58B62">01 // LANGUAGES &amp; FRONTEND</text>
+  <text x="34" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E5E7EB">Core Programming</text>
+  <line x1="34" y1="84" x2="364" y2="84" stroke="#C58B62" stroke-width="1.25"/>
+
+  <!-- Badges Row 1 -->
+  <rect x="34" y="102" width="102" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="85" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Python</text>
+  <rect x="148" y="102" width="96" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="196" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Java</text>
+  <rect x="256" y="102" width="108" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="310" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">JavaScript</text>
+
+  <!-- Badges Row 2 -->
+  <rect x="34" y="150" width="96" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="82" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">HTML5</text>
+  <rect x="142" y="150" width="96" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="190" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">CSS3</text>
+  <rect x="250" y="150" width="114" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="307" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">SQL</text>
+
+  <!-- Badges Row 3 -->
+  <rect x="34" y="198" width="158" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="113" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">React</text>
+  <rect x="204" y="198" width="160" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="284" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Vite</text>
+
+  <!-- Group 2: Backend, APIs & Databases -->
+  <rect x="416" y="20" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="408" y="12" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="408" y="30" width="5" height="208" fill="#C58B62"/>
+  <text x="430" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#C58B62">02 // BACKEND &amp; AI INTEGRATION</text>
+  <text x="430" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E5E7EB">APIs &amp; Data Stores</text>
+  <line x1="430" y1="84" x2="760" y2="84" stroke="#C58B62" stroke-width="1.25"/>
+
+  <rect x="430" y="102" width="158" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="509" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">FastAPI</text>
+  <rect x="600" y="102" width="160" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="680" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Flask</text>
+
+  <rect x="430" y="150" width="158" height="36" rx="7" fill="#C58B62"/>
+  <text x="509" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#151515">Gemini API</text>
+  <rect x="600" y="150" width="160" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="680" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Web Speech API</text>
+
+  <rect x="430" y="198" width="158" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="509" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">MySQL</text>
+  <rect x="600" y="198" width="160" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="680" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">SQLite</text>
+
+  <!-- Group 3: Security & Systems -->
+  <rect x="812" y="20" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="804" y="12" width="374" height="244" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="804" y="30" width="5" height="208" fill="#C58B62"/>
+  <text x="826" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#C58B62">03 // SYSTEMS &amp; CYBERSECURITY</text>
+  <text x="826" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E5E7EB">OS, Tooling &amp; Analysis</text>
+  <line x1="826" y1="84" x2="1156" y2="84" stroke="#C58B62" stroke-width="1.25"/>
+
+  <rect x="826" y="102" width="158" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="905" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Linux</text>
+  <rect x="996" y="102" width="160" height="36" rx="7" fill="#C58B62"/>
+  <text x="1076" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#151515">Kali Linux</text>
+
+  <rect x="826" y="150" width="158" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="905" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Git &amp; GitHub</text>
+  <rect x="996" y="150" width="160" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="1076" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#E5E7EB">Threat Analysis</text>
+
+  <rect x="826" y="198" width="330" height="36" rx="7" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <text x="991" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">Analytical Thinking &amp; Troubleshooting</text>
+</svg>

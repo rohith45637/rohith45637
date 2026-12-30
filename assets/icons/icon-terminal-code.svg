@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="100%" role="img" aria-labelledby="icon-term">
+  <title id="icon-term">Security &amp; Software CLI Icon</title>
+  <rect x="0" y="0" width="96" height="96" fill="#151515"/>
+  <rect x="14" y="14" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="8" y="8" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <!-- Terminal frame -->
+  <rect x="21" y="25" width="46" height="38" rx="6" fill="#151515" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="21" y1="34" x2="67" y2="34" stroke="#C58B62" stroke-width="1.75"/>
+  <polyline points="29,43 37,48 29,53" fill="none" stroke="#C58B62" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="42" y1="53" x2="56" y2="53" stroke="#E5E7EB" stroke-width="2.75" stroke-linecap="round"/>
+</svg>

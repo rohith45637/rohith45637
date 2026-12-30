@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Rohith S. — Obsidian Copper Profile Footer</title>
+  <rect x="0" y="0" width="1200" height="110" fill="#151515"/>
+
+  <!-- Layered 3D back frame -->
+  <rect x="24" y="20" width="1156" height="72" rx="10" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <!-- Front frame -->
+  <rect x="16" y="12" width="1156" height="72" rx="10" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
+
+  <!-- Left Copper accent tab -->
+  <rect x="16" y="26" width="5" height="44" fill="#C58B62"/>
+
+  <text x="42" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E5E7EB">Rohith S.  •  BE Cyber Security</text>
+  <text x="42" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#C58B62">Obsidian Copper Design System  |  github.com/rohith45637  •  linkedin.com/in/rohith-s-9aa002301</text>
+
+  <!-- Right badge -->
+  <rect x="942" y="31" width="206" height="34" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="1045" y="52.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">SECURED BY DESIGN</text>
+</svg>

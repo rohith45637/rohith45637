@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="100%" role="img" aria-labelledby="icon-defense">
+  <title id="icon-defense">AI Cyber Defense Platform Icon</title>
+  <rect x="0" y="0" width="96" height="96" fill="#151515"/>
+  <rect x="14" y="14" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="8" y="8" width="72" height="72" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <!-- Shield + Threat Node -->
+  <path d="M44 20 L65 28 L65 44 C65 56 56 65 44 70 C32 65 23 56 23 44 L23 28 Z" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <path d="M44 28 L57 33 L57 44 C57 52 51 58 44 62 C37 58 31 52 31 44 L31 33 Z" fill="#151515" stroke="#E5E7EB" stroke-width="1.75"/>
+  <circle cx="44" cy="44" r="5" fill="#C58B62"/>
+</svg>

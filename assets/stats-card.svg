@@ -13,22 +13,22 @@
   <!-- Header Row -->
   <text x="40" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">GITHUB STATISTICS // @ROHITH45637</text>
   <rect x="938" y="28" width="212" height="28" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
-  <text x="1044" y="46.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">REST + GRAPHQL VERIFIED</text>
+  <text x="1044" y="46.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">NATIVE API SYNC</text>
   <line x1="40" y1="64" x2="1150" y2="64" stroke="#C58B62" stroke-width="1.25"/>
 
   <!-- Sub-Card 1: Public Repositories -->
   <rect x="44" y="84" width="262" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
   <rect x="38" y="78" width="262" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="2"/>
   <text x="56" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">PUBLIC REPOSITORIES</text>
-  <text x="56" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E5E7EB">11</text>
-  <text x="56" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">11 Public • 0 Private • 0 Forks</text>
+  <text x="56" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E5E7EB">12</text>
+  <text x="56" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">12 Owned • 0 Forks • 0 Gists</text>
 
   <!-- Sub-Card 2: Stars & Repo Forks -->
   <rect x="322" y="84" width="262" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
   <rect x="316" y="78" width="262" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="2"/>
   <text x="334" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">STARS / REPO FORKS</text>
   <text x="334" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E5E7EB">0 / 2</text>
-  <text x="334" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">0 Stars • 2 Forks (DRP repos)</text>
+  <text x="334" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">0 Stars • 2 Repo Forks</text>
 
   <!-- Sub-Card 3: Profile Reach & Tenure -->
   <rect x="600" y="84" width="262" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
@@ -41,10 +41,10 @@
   <rect x="878" y="84" width="268" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
   <rect x="872" y="78" width="268" height="122" rx="10" fill="#151515" stroke="#C58B62" stroke-width="2"/>
   <text x="890" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">GRAPHQL CONTRIBUTIONS (12M)</text>
-  <text x="890" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E5E7EB">45</text>
-  <text x="890" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">35 Commits • 10 Repo Contribs</text>
+  <text x="890" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E5E7EB">70</text>
+  <text x="890" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#E5E7EB">59 Commits • 11 Repo Contribs</text>
 
-  <!-- Verified Status Footer Strip -->
+  <!-- Status Footer Strip -->
   <rect x="38" y="216" width="1108" height="24" rx="5" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
-  <text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#E5E7EB">VERIFIED (2026-12-30): 45 12m GraphQL contributions (35 commits, 10 repo contribs, 0 PRs/issues) • Auto-refreshed via update-stats.yml.</text>
+  <text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#E5E7EB">VERIFIED (2026-12-30 07:54 UTC): 70 12m GraphQL contributions (59 commits, 11 repo contribs, 0 PRs, 0 issues).</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-labelledby="langs-title langs-desc">
   <title id="langs-title">Rohith S. — Verified Top Languages</title>
-  <desc id="langs-desc">Obsidian Copper language breakdown across 11 public repositories owned by @rohith45637.</desc>
+  <desc id="langs-desc">Obsidian Copper language breakdown across 12 public repositories.</desc>
 
   <!-- Full-bleed solid Obsidian canvas -->
   <rect x="0" y="0" width="1200" height="280" fill="#151515"/>
@@ -11,46 +11,37 @@
   <rect x="16" y="34" width="5" height="200" fill="#C58B62"/>
 
   <!-- Header Row -->
-  <text x="40" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">TOP LANGUAGES // PUBLIC REPOSITORIES (11)</text>
+  <text x="40" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">TOP LANGUAGES // PUBLIC REPOSITORIES (12)</text>
   <rect x="920" y="28" width="230" height="28" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
-  <text x="1035" y="46.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">PUBLIC_LANGUAGES.JSON</text>
+  <text x="1035" y="46.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">GITHUB REST API</text>
   <line x1="40" y1="64" x2="1150" y2="64" stroke="#C58B62" stroke-width="1.25"/>
 
-  <!-- Row 1: Python 59.36% -->
   <text x="40" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#E5E7EB">Python</text>
   <rect x="190" y="80" width="740" height="16" rx="4" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="190" y="80" width="439" height="16" rx="4" fill="#C58B62"/>
-  <text x="954" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">59.36%</text>
-  <text x="1150" y="93" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">2,997,864 B</text>
-
-  <!-- Row 2: JavaScript 25.73% -->
+  <rect x="190" y="80" width="436" height="16" rx="4" fill="#C58B62"/>
+  <text x="954" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">58.89%</text>
+  <text x="1150" y="93" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">3,019,511 B</text>
   <text x="40" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#E5E7EB">JavaScript</text>
   <rect x="190" y="110" width="740" height="16" rx="4" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="190" y="110" width="190" height="16" rx="4" fill="#C58B62"/>
-  <text x="954" y="123" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">25.73%</text>
+  <rect x="190" y="110" width="188" height="16" rx="4" fill="#C58B62"/>
+  <text x="954" y="123" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">25.35%</text>
   <text x="1150" y="123" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">1,299,684 B</text>
-
-  <!-- Row 3: TypeScript 12.44% -->
   <text x="40" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#E5E7EB">TypeScript</text>
   <rect x="190" y="140" width="740" height="16" rx="4" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="190" y="140" width="92" height="16" rx="4" fill="#C58B62"/>
-  <text x="954" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">12.44%</text>
+  <rect x="190" y="140" width="91" height="16" rx="4" fill="#C58B62"/>
+  <text x="954" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">12.25%</text>
   <text x="1150" y="153" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">628,027 B</text>
-
-  <!-- Row 4: CSS 1.88% -->
   <text x="40" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#E5E7EB">CSS</text>
   <rect x="190" y="170" width="740" height="16" rx="4" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
   <rect x="190" y="170" width="14" height="16" rx="4" fill="#C58B62"/>
-  <text x="954" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">1.88%</text>
+  <text x="954" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">1.85%</text>
   <text x="1150" y="183" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">94,923 B</text>
-
-  <!-- Row 5: HTML 1.22% -->
   <text x="40" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#E5E7EB">HTML</text>
   <rect x="190" y="200" width="740" height="16" rx="4" fill="#151515" stroke="#C58B62" stroke-width="1.25"/>
   <rect x="190" y="200" width="9" height="16" rx="4" fill="#C58B62"/>
-  <text x="954" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">1.22%</text>
+  <text x="954" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#C58B62">1.20%</text>
   <text x="1150" y="213" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E5E7EB">61,720 B</text>
 
   <!-- Footer Note -->
-  <text x="40" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#C58B62">Verified public repo byte counts (also detected: Batchfile, Jinja, Shell, Mako, Dockerfile) • Auto-refreshed by update-stats.yml</text>
+  <text x="40" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#C58B62">Live byte totals across 12 owned public repos • Updated 2026-12-30 07:54 UTC (also detected: Batchfile, Jinja, Shell, Mako, Dockerfile)</text>
 </svg>

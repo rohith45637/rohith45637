@@ -8,9 +8,6 @@
 
 <table width="100%">
   <tr>
-    <td width="220" align="center" valign="middle">
-      <img src="./assets/profile_framed.png" alt="Rohith S. portrait in Obsidian Copper frame" width="200" />
-    </td>
     <td valign="middle">
       <h3>Rohith S.</h3>
       <p><strong>Final-year BE Cyber Security Student</strong> • Musiri, Trichy District, Tamil Nadu</p>
@@ -141,25 +138,10 @@ Final-year **BE Cyber Security** student at **Paavai Engineering College, Namakk
 
 ---
 
-<!-- 05. Certifications & Achievements -->
+<!-- 05. GitHub Statistics & Top Languages -->
 
 <p>
-  <img src="./assets/section-certifications-achievements.svg" alt="05 // Certifications & Achievements" width="100%" />
-</p>
-
-| Credential / Achievement | Issuer / Host | Date / Duration | Verified Outcome |
-| :--- | :--- | :--- | :--- |
-| **NPTEL Elite: Social Networks** | IIT Madras (12-week course) | Jul – Oct 2026 | **Score: 61% (Elite)** |
-| **Cybersecurity Analyst Job Simulation (Tata)** | Forage | Dec 2026 | Completed |
-| **HACKNEXT'25 (30-Hour National Level Hackathon)** | SNS College of Technology | Oct 2025 | Participated / Completed |
-| **Building a Chatbot Using Python** | GUVI (HCL) | Sep 2026 | Completed |
-
----
-
-<!-- 06. GitHub Statistics & Top Languages -->
-
-<p>
-  <img src="./assets/section-github-stats.svg" alt="06 // GitHub Stats" width="100%" />
+  <img src="./assets/section-github-stats.svg" alt="05 // GitHub Stats" width="100%" />
 </p>
 
 <div align="center">
@@ -182,10 +164,10 @@ Final-year **BE Cyber Security** student at **Paavai Engineering College, Namakk
 
 ---
 
-<!-- 07. Contribution Activity -->
+<!-- 06. Contribution Activity -->
 
 <p>
-  <img src="./assets/section-contribution-activity.svg" alt="07 // Contribution Activity" width="100%" />
+  <img src="./assets/section-contribution-activity.svg" alt="06 // Contribution Activity" width="100%" />
 </p>
 
 - **Verified 12-Month GraphQL Summary:** `70` total calendar contributions (`59` commit contributions, `11` repository contributions, `0` issue contributions, `0` pull request contributions, `0` PR reviews, `0` restricted contributions).
@@ -194,10 +176,10 @@ Final-year **BE Cyber Security** student at **Paavai Engineering College, Namakk
 
 ---
 
-<!-- 08. Contact Links -->
+<!-- 07. Contact Links -->
 
 <p>
-  <img src="./assets/section-connect.svg" alt="08 // Connect" width="100%" />
+  <img src="./assets/section-connect.svg" alt="07 // Connect" width="100%" />
 </p>
 
 <table width="100%">
